@@ -3,6 +3,8 @@
 
 **Where do the data stop, and where do nuclear models disagree?** Rotate a chart of ground-state half-lives, switch to a flat coordinate grid and inspect three published shell-closure hypotheses. This is a reproducible exploration of an older evaluation. It does not establish the location of a lifetime maximum.
 
+**[Expedition 003 · The Cartographers](EXPEDITION-003.md)** compares physics-informed regressions with four post-2020 observations. The ranking changes when channel-specific proxies are excluded.
+
 **[Expedition 002 · The Blind Navigator](EXPEDITION-002.md)** tested four extrapolation rules. At an eight-neutron gap, the best rule by mean absolute log error came within a factor of ten on only 2 of 17 endpoints.
 
 ![Archipelago in three dimensions](view.png)
