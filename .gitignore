@@ -1,0 +1,4 @@
+__pycache__/
+nubase.txt
+.venv/
+*.pyc
